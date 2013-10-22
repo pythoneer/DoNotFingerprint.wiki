@@ -1,4 +1,4 @@
 DoNotFingerprint
 
-[[Fingerprinting factors]]
-[[Tracking techniques]]
+* [[Fingerprinting factors]]
+* [[Tracking techniques]]

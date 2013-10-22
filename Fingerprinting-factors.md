@@ -2,12 +2,20 @@
 List of factors and possible counter-measures. (Brainstorm)
 
 * Font list
-* Addon list
-* Plugin list
-* Screen resolution
-* 
+* Addon/Plugin list
+* Screen resolution / screen color depth
+* User Agent
+* Time Zone
+
+### Font list
+**Flash font detection vs. Javascript font detection**
+There are two techniques of font detection in common browsers: 1. via Flash 2. via JavaScript. 
+In practice almost all font profiling efforts use font detection via flash. Although JS allows font detection it is not suitable for retrieval of complete font lists supported by the browser. JS is good for checks if _a specific font_ is supported by the browser - generating a supported font list would need a very inefficient loop testing a big fontlist against the browser. 
 
 ## Links
 ### Fingerprint Checks 
 * [EFF-Panotpiclick](https://panopticlick.eff.org/) 
 * [Font detection script](http://font-detect.s3.amazonaws.com/index.html)
+
+### Tracking & Anonymization
+* [Wikipedia - Anonymität im Internet](http://de.wikipedia.org/wiki/Anonymit%C3%A4t_im_Internet)

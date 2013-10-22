@@ -19,8 +19,32 @@ Show custom list of fonts (either random or union list of fonts)
 
 ##### 2. hiding the font list
 Tweeking the flash implementation to hide the supported font list.
-<details to come>
 
+Hiding the systems font list from the flash plugin is possible by tweeking the `mms.cfg` configuration file of the respective flash implementation.
+
+These settings are mad in the _Privacy and Security Settings File_ `mms.cfg`.
+Finding the mms.cfg:
+* Win7 64 `C:\Windows\SysWOW64\Macromed\Flash`
+* Win `C:\WINDOWS\System32\Macromed\Flash`
+* Mac `/Library/Application Support/Macromedia`
+* Linux `/etc/adobe/`
+
+Finding the mms.cfg in Chromes _Pepper Flash_:
+As Chrome uses it's own Flash implementation called _Pepper Flash_ we need to treat Chrome seperatly.
+* create or edit `mms.cfg` in ...
+* Win `C:\Users\mpj\AppData\Local\Google\Chrome\User Data\Profile xx\Pepper Data\Shockwave Flash\System`
+* Mac `/Users/mpj/Library/Application Support/Google/Chrome/Default/Pepper Data/Shockwave Flash/System`
+
+Edit mms.cfg
+* add or change `DisableDeviceFontEnumeration=1`
+* restart Flashplugin and/or Browser
+* test with Detection websites
+Chrome
+Da Chrome eine eigene Flash-Implementierung namens "Pepper Flash" nutzt, ist eine zusätzliche Konfiguration nötig.
+Die Datei mms.cfg in folgendem Verzeichnis anlegen ("System" muss evtl. erstellt werden):
+Win C:\Users\mpj\AppData\Local\Google\Chrome\User Data\Profile xx\Pepper Data\Shockwave Flash\System
+Mac /Users/mpj/Library/Application Support/Google/Chrome/Default/Pepper Data/Shockwave Flash/System
+Folgendes in die Datei schreiben DisableDeviceFontEnumeration=1 und speichern
 
 ## Links
 ### Fingerprint Checks 

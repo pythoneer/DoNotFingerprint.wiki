@@ -8,4 +8,6 @@ List of factors and possible counter-measures. (Brainstorm)
 * 
 
 ## Links
-Fingerprint Checks: [EFF-Panotpiclick](https://panopticlick.eff.org/)
+### Fingerprint Checks 
+* [EFF-Panotpiclick](https://panopticlick.eff.org/) 
+* [Font detection script](http://font-detect.s3.amazonaws.com/index.html)

@@ -1,1 +1,4 @@
-Welcome to the DoNotFingerprint wiki!
+DoNotFingerprint
+
+[[Fingerprinting factors]]
+[[Tracking techniques]]

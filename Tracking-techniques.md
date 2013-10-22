@@ -1,6 +1,6 @@
 General collection of techniques used to identify and track browser users.
 
-* cookies (classic)
+* HTTP cookies
 * Flash cookies
 * ip
 * [E-TAG-Tracking](http://lucb1e.com/rp/cookielesscookies/)

@@ -34,6 +34,7 @@ As Chrome uses it's own Flash implementation called _Pepper Flash_ we need to tr
 * create or edit `mms.cfg` in ...
 * Win `C:\Users\mpj\AppData\Local\Google\Chrome\User Data\Profile xx\Pepper Data\Shockwave Flash\System`
 * Mac `/Users/mpj/Library/Application Support/Google/Chrome/Default/Pepper Data/Shockwave Flash/System`
+* Linux `~/.config/google-chrome/Default/Pepper Data/Shockwave Flash/System`
 
 Edit mms.cfg
 * add or change `DisableDeviceFontEnumeration=1`
